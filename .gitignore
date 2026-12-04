@@ -73,3 +73,7 @@ seed_demo.py
 audit_writer/
 
 reseed_matters.py
+
+# Retrieval eval: embedding cache and per-run results
+evals/.cache/
+evals/results/

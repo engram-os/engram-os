@@ -1,0 +1,52 @@
+{"id": "q01", "category": "exact_id", "matter_id": null, "query": "status of claim 2026-AET-19032", "relevant_ids": ["ing-aet-19032", "smith-modifier-call", "smith-resubmitted"], "note": "Notes count: they are the status of that claim."}
+{"id": "q02", "category": "exact_id", "matter_id": null, "query": "2026-AET-19047", "relevant_ids": ["ing-aet-19047", "smith-pt-bundling"], "note": "Bare identifier. Same patient as 19032 \u2014 the hard part is ranking 19047 above 19032."}
+{"id": "q03", "category": "exact_id", "matter_id": null, "query": "which claim got a CO-197", "relevant_ids": ["ing-cig-30881", "kb-co197"], "note": null}
+{"id": "q04", "category": "exact_id", "matter_id": null, "query": "PA-HUM-8813", "relevant_ids": ["ing-hum-pa-8813"], "note": "Strict: only the auth document itself."}
+{"id": "q05", "category": "exact_id", "matter_id": null, "query": "where are we with PA-CIG-6620", "relevant_ids": ["ing-cig-pa-6620"], "note": null}
+{"id": "q06", "category": "exact_id", "matter_id": null, "query": "claim 2026-UHC-55187", "relevant_ids": ["ing-uhc-55187", "note-williams-uhc"], "note": null}
+{"id": "q07", "category": "exact_id", "matter_id": null, "query": "what does CO-22 mean", "relevant_ids": ["kb-co22"], "note": "Definition only; the Okafor denial is not counted."}
+{"id": "q08", "category": "exact_id", "matter_id": null, "query": "is CPT 27447 authorized", "relevant_ids": ["ing-hum-pa-8813"], "note": null}
+{"id": "q09", "category": "exact_id", "matter_id": null, "query": "which claims were billed as 99214", "relevant_ids": ["ing-aet-19032", "ing-uhc-55120", "ing-bcbs-44210"], "note": "Documents only; the notes mentioning 99214 are not counted."}
+{"id": "q10", "category": "exact_id", "matter_id": null, "query": "QX7PLM", "relevant_ids": ["p-flight"], "note": null}
+{"id": "q11", "category": "exact_id", "matter_id": null, "query": "2026-CIG-30902", "relevant_ids": ["ing-cig-30902", "note-nguyen-late"], "note": null}
+{"id": "q12", "category": "exact_id", "matter_id": null, "query": "anything on 2026-ANT-71415", "relevant_ids": ["ing-ant-71415", "garcia-dx-mismatch"], "note": null}
+{"id": "q13", "category": "exact_id", "matter_id": null, "query": "when to use modifier 59", "relevant_ids": ["kb-mod59"], "note": null}
+{"id": "q14", "category": "paraphrase", "matter_id": null, "query": "why did the payer bounce Jane's visit", "relevant_ids": ["ing-aet-19032", "smith-modifier-call"], "note": null}
+{"id": "q15", "category": "paraphrase", "matter_id": null, "query": "how long do we have to contest the Smith denials", "relevant_ids": ["smith-deadline"], "note": null}
+{"id": "q16", "category": "paraphrase", "matter_id": null, "query": "can the scan still get approved after the fact", "relevant_ids": ["doe-retro-auth"], "note": "doe-lesson is related but does not answer the question."}
+{"id": "q17", "category": "paraphrase", "matter_id": null, "query": "how do we stop imaging from getting rejected again", "relevant_ids": ["doe-lesson"], "note": null}
+{"id": "q18", "category": "paraphrase", "matter_id": null, "query": "how can we prove the insurer received our submission in time", "relevant_ids": ["kb-timely-proof"], "note": null}
+{"id": "q19", "category": "paraphrase", "matter_id": null, "query": "when is the joint operation happening", "relevant_ids": ["note-lee-surgery"], "note": "Distractor: p-knee-physio (my knee)."}
+{"id": "q20", "category": "paraphrase", "matter_id": null, "query": "how do I keep the bread culture going", "relevant_ids": ["p-sourdough"], "note": null}
+{"id": "q21", "category": "paraphrase", "matter_id": null, "query": "why were the first assistant answers so sluggish", "relevant_ids": ["p-engram-keepalive"], "note": null}
+{"id": "q22", "category": "paraphrase", "matter_id": null, "query": "which parent's policy pays first for a kid", "relevant_ids": ["kb-birthday-rule"], "note": null}
+{"id": "q23", "category": "paraphrase", "matter_id": null, "query": "locked out of the apartment, who can let me in", "relevant_ids": ["p-spare-key"], "note": null}
+{"id": "q24", "category": "paraphrase", "matter_id": null, "query": "when does my travel document run out", "relevant_ids": ["p-passport"], "note": null}
+{"id": "q25", "category": "paraphrase", "matter_id": null, "query": "how much was air conditioning costing me", "relevant_ids": ["p-electric"], "note": null}
+{"id": "q26", "category": "paraphrase", "matter_id": null, "query": "why did we drop the task queue for something simpler", "relevant_ids": ["p-engram-apscheduler"], "note": null}
+{"id": "q27", "category": "paraphrase", "matter_id": null, "query": "proportions for iced coffee concentrate", "relevant_ids": ["p-coldbrew"], "note": null}
+{"id": "q28", "category": "paraphrase", "matter_id": null, "query": "what to order at the noodle shop", "relevant_ids": ["p-ramen"], "note": null}
+{"id": "q29", "category": "paraphrase", "matter_id": null, "query": "what did the therapist say about my sore leg", "relevant_ids": ["p-knee-physio"], "note": "Distractor: note-lee-surgery."}
+{"id": "q30", "category": "filter_scoped", "matter_id": "m-smith-aetna", "query": "what's the next step on the appeal", "relevant_ids": ["smith-resubmitted"], "note": null}
+{"id": "q31", "category": "filter_scoped", "matter_id": "m-doe-cigna", "query": "what's the next step on the appeal", "relevant_ids": ["doe-p2p", "doe-retro-auth"], "note": null}
+{"id": "q32", "category": "filter_scoped", "matter_id": "m-garcia-anthem", "query": "what's the next step on the appeal", "relevant_ids": ["garcia-reconsideration"], "note": null}
+{"id": "q33", "category": "filter_scoped", "matter_id": "m-smith-aetna", "query": "why was this denied", "relevant_ids": ["ing-aet-19032", "ing-aet-19047", "smith-modifier-call", "smith-pt-bundling"], "note": "Two denials in this matter, so four relevant."}
+{"id": "q34", "category": "filter_scoped", "matter_id": "m-doe-cigna", "query": "why was this denied", "relevant_ids": ["ing-cig-30881", "doe-lesson"], "note": null}
+{"id": "q35", "category": "filter_scoped", "matter_id": "m-garcia-anthem", "query": "why was this denied", "relevant_ids": ["ing-ant-71415", "garcia-dx-mismatch"], "note": null}
+{"id": "q36", "category": "filter_scoped", "matter_id": "m-doe-cigna", "query": "did we speak to the patient", "relevant_ids": ["doe-patient-call"], "note": null}
+{"id": "q37", "category": "filter_scoped", "matter_id": "m-smith-aetna", "query": "is there a deadline we need to hit", "relevant_ids": ["smith-deadline"], "note": null}
+{"id": "q38", "category": "no_answer", "matter_id": null, "query": "what dose is my blood pressure medication", "relevant_ids": [], "note": "Distractor: p-vitd."}
+{"id": "q39", "category": "no_answer", "matter_id": null, "query": "when is the Medicare audit", "relevant_ids": [], "note": null}
+{"id": "q40", "category": "no_answer", "matter_id": null, "query": "what's the streaming service password", "relevant_ids": [], "note": "Distractor: p-wifi."}
+{"id": "q41", "category": "no_answer", "matter_id": null, "query": "did Kaiser deny any of our claims", "relevant_ids": [], "note": "No Kaiser in the corpus; every denial is a distractor."}
+{"id": "q42", "category": "no_answer", "matter_id": null, "query": "how do I rotate the car's tyres", "relevant_ids": [], "note": "Distractor: p-oil."}
+{"id": "q43", "category": "no_answer", "matter_id": null, "query": "status of claim 2026-AET-20001", "relevant_ids": [], "note": "Near-miss ID: one-digit-off claim numbers exist. Hardest case."}
+{"id": "q44", "category": "no_answer", "matter_id": null, "query": "what's my accountant's phone number", "relevant_ids": [], "note": "p-tax mentions the accountant but has no number."}
+{"id": "q45", "category": "no_answer", "matter_id": null, "query": "recipe for lasagna", "relevant_ids": [], "note": null}
+{"id": "q46", "category": "multi_relevant", "matter_id": null, "query": "which denials came from missing modifiers", "relevant_ids": ["ing-aet-19032", "ing-uhc-55120", "smith-modifier-call", "note-patel-uhc"], "note": null}
+{"id": "q47", "category": "multi_relevant", "matter_id": null, "query": "everything about Susan Lee's knee surgery", "relevant_ids": ["ing-hum-pa-8813", "note-lee-surgery", "kb-humana-pa-window"], "note": null}
+{"id": "q48", "category": "multi_relevant", "matter_id": null, "query": "Cigna's rules on filing deadlines and authorizations", "relevant_ids": ["kb-co29-cigna", "doe-retro-auth"], "note": null}
+{"id": "q49", "category": "multi_relevant", "matter_id": null, "query": "what trips are coming up", "relevant_ids": ["p-flight", "p-wedding"], "note": "p-passport not counted (it's not a trip)."}
+{"id": "q50", "category": "multi_relevant", "matter_id": null, "query": "what setup decisions have I noted for Engram", "relevant_ids": ["p-engram-qdrant", "p-engram-keepalive", "p-engram-apscheduler"], "note": null}
+{"id": "q51", "category": "multi_relevant", "matter_id": null, "query": "which claims have timely filing problems", "relevant_ids": ["ing-cig-30902", "note-nguyen-late"], "note": "kb-co29-cigna / kb-timely-proof are general, not claims."}
+{"id": "q52", "category": "multi_relevant", "matter_id": null, "query": "what recurring bills do I pay", "relevant_ids": ["p-gym", "p-car-insurance", "p-electric"], "note": null}

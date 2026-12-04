@@ -1,0 +1,2 @@
+# Retrieval eval only (evals/retrieval_eval.py). Not installed in Docker images.
+rank_bm25==0.2.2
